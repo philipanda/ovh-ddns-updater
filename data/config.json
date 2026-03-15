@@ -1,0 +1,10 @@
+{
+    "publicIPServiceURL": "https://api.ipify.org",
+    "cachedIPAddressFile": "last_public_ip.cache",
+    "dnsUpdateBaseURL": "https://dns.eu.ovhapis.com/nic/update",
+
+    "checkInterval": "10s",
+    "initialRetryDelay": "2s",
+    "maximumRetryAttempts": 5,
+    "httpRequestTimeout": "10s"
+}

@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+    dyndns-updater:
+        build: .
+        container_name: dyndns-updater
+        restart: unless-stopped
+        volumes:
+            - ./data:/application/data

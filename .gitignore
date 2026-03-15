@@ -1,0 +1,4 @@
+data/auth.json
+data/hosts.json
+*.cache
+ovh-ddns-updater
